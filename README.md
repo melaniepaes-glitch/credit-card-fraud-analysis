@@ -150,8 +150,8 @@ Only publish screenshots after reviewing them for sensitive information.
 ## Key Insights & Business Recommendations
 
 1. **Fraud Impact:** Only 0.58% of transactions were fraudulent, but they represented 4.26% ($1.17M) of total transaction value. Prioritize monitoring higher-value suspicious transactions.
-2. **Transaction Trends:** Monthly transaction volumes fluctuated significantly, with a peak in late 2019. Monitor unusual changes in transaction activity.
-3. **Geographic Patterns:** Fraudulent transactions occurred across the US, with visible concentrations in the eastern regions. Compare regional fraud rates to identify higher-risk areas.
+2. **Transaction Trends:** Monthly transaction volumes fluctuated significantly, with a peak in peaked in December 2019 (42,308 transactions). Monitor unusual changes in transaction activity.
+3. **Geographic Patterns:** Fraudulent transactions occurred across the US, concetrated along the US East Coast. Compare regional fraud rates to identify higher-risk areas.
 4. **Spending Behavior:** Transaction amounts varied by category and gender. Use category-specific spending patterns to help identify unusual transactions.
 5. **Business Value:** Combining financial KPIs, time trends, geographic analysis, and transaction distributions supports more informed fraud monitoring and investigation.
 - Transaction activity is analyzed over **January 2019 through December 2020**, using validated day-month-year timestamps.
