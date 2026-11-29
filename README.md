@@ -34,7 +34,7 @@ Analyze historical credit-card transactions to understand fraud prevalence, spen
 
 ## Dashboard
 
-<img width="1736" height="732" alt="Screenshot 2026-11-14 181910" src="https://github.com/user-attachments/assets/e80b88cd-10ba-49a3-8431-782f65e00f1e" />
+<img width="1736" height="732" alt="Dashboard overview with six KPI cards" src="https://github.com/user-attachments/assets/e80b88cd-10ba-49a3-8431-782f65e00f1e" />
 
 
 <img width="1772" height="728" alt="Screenshot 2026-11-14 182056" src="https://github.com/user-attachments/assets/dd59be57-ba2e-4653-80d2-d67e58421d66" />
