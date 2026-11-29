@@ -27,7 +27,7 @@ Analyze historical credit-card transactions to understand fraud prevalence, spen
 ## Workflow and tools
 
 1. **Data validation:** Checked row counts, unique transaction IDs, date parsing, and duplicate-import risk. The December 2019 supplementary file overlaps with the main dataset; it must not be appended blindly.
-2. **Excel:** Exploratory summaries and descriptive analysis; the private workbook is excluded from this public repository pending privacy review.
+2. **Excel:** Exploratory summaries and descriptive analysis; The raw source data files are not included in this repository.
 3. **MySQL:** Queries for descriptive aggregations and transaction analysis; review script and data-source limitations before running.
 4. **Python:** Notebook-based exploratory analysis of fraud labels, amounts, time patterns, and categories.
 5. **Power BI:** Interactive dashboard with transaction/fraud KPIs, gender/category/fraud-status slicers, geographic maps, monthly transaction counts, weekly illustrative inflation-adjusted totals, and an **MAQ Software box-and-whisker** chart.
