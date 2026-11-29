@@ -3,7 +3,7 @@
 **Exploratory analytics portfolio | Python · MySQL · Excel · Power BI**
 
 ## Overview
-Analyze historical credit-card transactions to understand fraud prevalence, spending distributions, transaction trends, and geographic patterns. This is an **exploratory analytics and dashboard project**, not a trained fraud prediction model or real-time detection system. Dataset provided as part of the capstone project for the Purdue University / IBM Post Graduate Program in Data Analytics. The raw data contains sensitive fields and is not redistributed here.
+Analyze historical credit-card transactions to understand fraud prevalence, spending distributions, transaction trends, and geographic patterns. This is an **exploratory analytics and dashboard project**, not a trained fraud prediction model or real-time detection system. Transaction activity is analyzed over **January 2019 through December 2020**, using validated day-month-year timestamps. Dataset provided as part of the capstone project for the Purdue University / IBM Post Graduate Program in Data Analytics. The raw data contains sensitive fields and is not redistributed here. 
 
 ## Dataset at a glance
 
@@ -27,7 +27,7 @@ Analyze historical credit-card transactions to understand fraud prevalence, spen
 ## Workflow and tools
 
 1. **Data validation:** Checked row counts, unique transaction IDs, date parsing, and duplicate-import risk. The December 2019 supplementary file overlaps with the main dataset; it must not be appended blindly.
-2. **Excel:** Exploratory summaries and descriptive analysis; The raw source data files are not included in this repository.
+2. **Excel:** Exploratory summaries and descriptive analysis; the raw source data files are not included in this repository.
 3. **MySQL:** Queries for descriptive aggregations and transaction analysis; review script and data-source limitations before running.
 4. **Python:** Notebook-based exploratory analysis of fraud labels, amounts, time patterns, and categories.
 5. **Power BI:** Interactive dashboard with transaction/fraud KPIs, gender/category/fraud-status slicers, geographic maps, monthly transaction counts, weekly illustrative inflation-adjusted totals, and an **MAQ Software box-and-whisker** chart.
@@ -154,7 +154,6 @@ Only publish screenshots after reviewing them for sensitive information.
 3. **Geographic Patterns:** Fraudulent transactions occurred across the US, concetrated along the US East Coast. Compare regional fraud rates to identify higher-risk areas.
 4. **Spending Behavior:** Transaction amounts varied by category and gender. Use category-specific spending patterns to help identify unusual transactions.
 5. **Business Value:** Combining financial KPIs, time trends, geographic analysis, and transaction distributions supports more informed fraud monitoring and investigation.
-- Transaction activity is analyzed over **January 2019 through December 2020**, using validated day-month-year timestamps.
 
 ## Skills demonstrated
 
