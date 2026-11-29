@@ -142,7 +142,7 @@ Only publish screenshots after reviewing them for sensitive information.
 
 - This is **descriptive fraud analytics**, not a classifier; do not claim prediction accuracy or fraud prevention impact.
 - Fraud labels are rare (about 0.58%), and observational patterns do not prove causation.
-- The source includes sensitive card numbers, names, addresses, and birth dates. **Do not publish raw CSV files, an unreviewed `.pbix`, or the private Excel workbook.**
+- The source includes sensitive card numbers, names, addresses, and birth dates. **Do not publish raw CSV files, an unreviewed `.pbix`, or or any file containing raw card-holder data.**
 - The supplementary location file has rounded card identifiers; exact card-number joins are not trustworthy without additional validation.
 - The SQL script uses environment-specific CSV paths. Update these paths, check MySQL import permissions, and review the script before execution.
 
@@ -151,7 +151,7 @@ Only publish screenshots after reviewing them for sensitive information.
 
 1. **Fraud Impact:** Only 0.58% of transactions were fraudulent, but they represented 4.26% ($1.17M) of total transaction value. Prioritize monitoring higher-value suspicious transactions.
 2. **Transaction Trends:** Monthly transaction volumes fluctuated significantly, with a peak in December 2019 (42,308 transactions). Monitor unusual changes in transaction activity.
-3. **Geographic Patterns:** Fraudulent transactions occurred across the US, concetrated along the US East Coast. Compare regional fraud rates to identify higher-risk areas.
+3. **Geographic Patterns:** Fraudulent transactions occurred across the US, concentrated along the US East Coast. Compare regional fraud rates to identify higher-risk areas.
 4. **Spending Behavior:** Transaction amounts varied by category and gender. Use category-specific spending patterns to help identify unusual transactions.
 5. **Business Value:** Combining financial KPIs, time trends, geographic analysis, and transaction distributions supports more informed fraud monitoring and investigation.
 
